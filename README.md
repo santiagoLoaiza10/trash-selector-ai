@@ -14,7 +14,7 @@
 
 </div>
 
-> **Intellectual Property Notice:** **Trash Selector** is officially registered software (**DNDA**, Colombia) owned by **Universidad de Antioquia (GEPAR Research Group)**. This showcase repository documents the system architecture, engineering trade-offs, quantitative benchmarks, and my contributions as co-developer without publishing proprietary source code, trained weights, or datasets.
+> **Intellectual Property Notice:** Both **Trash Selector Kids** (*DNDA Filing No. `1-2026-237448`*, filed Dec 4, 2026) and **Trash Training Studio** (*DNDA Filing No. `1-2026-211307`*, filed Oct 29, 2026) are registered under *Registro de Soporte Lógico – Software* (**DNDA**, Colombia) by **Universidad de Antioquia (GEPAR Research Group)**. This showcase repository documents the system architecture, engineering trade-offs, quantitative benchmarks, and my contributions as co-developer without publishing proprietary source code, trained weights, or datasets.
 
 ---
 
@@ -80,13 +80,34 @@ Evaluation across independent hold-out splits (zero overlap with training batche
 
 ---
 
-## 5. My Role & Contributions
-- Designed and implemented the **CanMV K230 camera-only UART firmware** and the **PC `float32` TensorFlow/Keras inference engine**.
-- Built the asynchronous **PyQt5 `QThread` serial communication protocol** (`CMD:FOTO`, framed binary JPEG transfer, Active Learning local persistence).
-- Engineered leakage-free dataset partitions, GPU training pipelines, and generalization benchmarks comparing fine-tuned vs. frozen-backbone MobileNetV2 models.
-- Co-authored the technical documentation, IEEE-format research report, user/technical manuals, and promotional/technical demo material within **GEPAR — Universidad de Antioquia**.
+## 5. Companion Software: Trash Training Studio
+As part of the **Trash Selector** ecosystem, our team also developed **Trash Training Studio** (*Software Generador de Modelos de IA para Clasificación de Residuos*), a dedicated desktop application that streamlines dataset preparation and custom AI model training for waste classification without requiring manual scripting.
+
+- **Intellectual Property Filing:** Official Software Copyright Registration (**DNDA — Dirección Nacional de Derecho de Autor**, Colombia)
+- **Filing Number (*Radicado No.*):** `1-2026-211307` *(filed October 29, 2026)*
+- **Classification:** *Registro de Soporte Lógico – Software*
+- **Institutional Holder:** **Universidad de Antioquia**
 
 ---
 
-## 6. Credits & Institutional Affiliation
-Developed collaboratively at the **GEPAR Research Group**, Faculty of Engineering, **Universidad de Antioquia (UdeA)**, Medellín, Colombia.
+## 6. My Role & Contributions
+- Designed and implemented the **CanMV K230 camera-only UART firmware** and the **PC `float32` TensorFlow/Keras inference engine**.
+- Built the asynchronous **PyQt5 `QThread` serial communication protocol** (`CMD:FOTO`, framed binary JPEG transfer, Active Learning local persistence).
+- Engineered leakage-free dataset partitions, GPU training pipelines, and generalization benchmarks comparing fine-tuned vs. frozen-backbone MobileNetV2 models.
+- Co-authored the technical documentation, IEEE-format research report, user/technical manuals, and software deliverables for **Trash Selector** and **Trash Training Studio** within **GEPAR — Universidad de Antioquia**.
+
+---
+
+## 7. Project Directors, Team & Institutional Affiliation
+
+**Project Directors**
+- **Prof. David Fernández** — Project Director & Coordinator of the GEPAR Research Group (Universidad de Antioquia)
+- **Prof. Ricardo Moreno** — Project Director (Mechanical Engineering, Universidad de Antioquia)
+
+**Development Team (GEPAR — Universidad de Antioquia)**
+- **Santiago Castaño Loaiza** — Electronic Engineering ([@santiagoLoaiza10](https://github.com/santiagoLoaiza10))
+- **Juan José Balvin Torres** — Telecommunications Engineering ([@juan-balvin](https://github.com/juan-balvin))
+- **Juan Carlos Murillo Florez** — Telecommunications Engineering
+- **Jhonatan David Caamaño** — Mechanical Engineering
+
+*Developed at the **GEPAR Research Group**, Faculty of Engineering, **Universidad de Antioquia (UdeA)**, Medellín, Colombia.*
